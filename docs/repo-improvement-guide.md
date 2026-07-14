@@ -6,14 +6,19 @@
 **Scope:** `apps/api`, `apps/web`, `packages/*`  
 **Out of scope:** The 53 GitHub issues already filed for functional bugs, security holes, races, and UI defects — fix those separately (see Issues #1–#53).
 
+**Master tracking:** Status of these items lives in [`IMPROVEMENT_ROADMAP.md`](../IMPROVEMENT_ROADMAP.md) (IDs like `H-OPS-01`, `M-API-01`).  
+**Before starting work:** Read [`docs/README.md`](./README.md) and check for an existing ADR or feature doc.
+
 ---
 
 ## How to use this guide
 
 1. Pick one track (Reliability, Contracts, Quality, Observability, or UX).
-2. Implement behind clear acceptance criteria (listed per item).
-3. Add or extend tests so the improvement does not regress.
-4. Prefer small PRs: one improvement theme per PR.
+2. Find the matching roadmap ID and set it to `IN_PROGRESS`.
+3. Implement behind clear acceptance criteria (listed per item).
+4. Add or extend tests so the improvement does not regress.
+5. Update `CHANGELOG.md` + add `docs/improvements/YYYY-MM-DD-….md`.
+6. Prefer small PRs: one improvement theme per PR.
 
 ---
 

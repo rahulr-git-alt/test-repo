@@ -1,0 +1,7 @@
+# Completed feature documentation
+
+Place one Markdown file per completed feature:
+
+`YYYY-MM-DD-short-feature-name.md`
+
+Required sections: Date, Description, Files Modified, Reason, Impact, Future Improvements, How to use / configure, Test notes.
