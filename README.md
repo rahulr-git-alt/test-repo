@@ -8,6 +8,7 @@ Built as a **Turborepo monorepo** with Next.js, NestJS, PostgreSQL, Redis, Fireb
 
 ## Table of contents
 
+- [Living documentation](#living-documentation)
 - [Architecture](#architecture)
 - [Prerequisites](#prerequisites)
 - [Installation](#installation)
@@ -23,6 +24,25 @@ Built as a **Turborepo monorepo** with Next.js, NestJS, PostgreSQL, Redis, Fireb
 - [Troubleshooting](#troubleshooting)
 - [Project structure](#project-structure)
 - [License](#license)
+
+---
+
+## Living documentation
+
+This repository is maintained as a **living knowledge base**. Before starting any feature or fix, read the docs to avoid duplicate work.
+
+| Document | Purpose |
+|----------|---------|
+| [docs/README.md](./docs/README.md) | Documentation index & rules |
+| [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md) | Current system architecture |
+| [IMPROVEMENT_ROADMAP.md](./IMPROVEMENT_ROADMAP.md) | Prioritized backlog (High / Medium / Low) — completed, in progress, pending |
+| [CHANGELOG.md](./CHANGELOG.md) | Features, fixes, enhancements, decisions |
+| [docs/TODO.md](./docs/TODO.md) | Partial work & remaining tasks |
+| [docs/adr/](./docs/adr/) | Architecture Decision Records |
+| [docs/progress/](./docs/progress/) | Daily & weekly progress summaries |
+| [docs/repo-improvement-guide.md](./docs/repo-improvement-guide.md) | Non-bug production-readiness improvements |
+
+**Rule:** Every completed task updates the roadmap, changelog, and a short note under `docs/features/` or `docs/improvements/`.
 
 ---
 
